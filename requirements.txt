@@ -1,4 +1,4 @@
 # Runtime dependencies for the CLI (src/automation.py) and GitHub Actions.
 # The desktop GUI additionally needs requirements-gui.txt.
-PyGithub==2.10.0
+PyGithub==2.11.0
 python-dotenv==1.2.4
